@@ -1,2 +1,6 @@
-[[home]]
-- [[Hardware]]
+[Home](home)
+- [Hardware](hardware)
+- [Electronics](Electronics)
+- [Microcontroller Software](Microcontroller)
+- [Acquisition Software](Acquisition)
+- [Analysis Software](Analysis)
