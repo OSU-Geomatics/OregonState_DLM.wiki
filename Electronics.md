@@ -1,9 +1,9 @@
-# Electronics Package
+## Electronics Package
 
-## Goals
+### Goals
 
-## Hardware
+### Hardware
 
-## Schematic
+### Schematic
 
-## Protoboard Design
+### Protoboard Design
