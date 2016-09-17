@@ -1,8 +1,8 @@
 ## Desktop Learning Module - Response Spectrum Device(DLM-RSD)
 (Overview description of Project)
 
-### Hardware Construction
-[Link to Hardware](Hardware)
+### Physical Model
+[Link to Physical Model](Model)
 
 (brief description of hardware)
 
