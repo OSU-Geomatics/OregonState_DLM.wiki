@@ -1,5 +1,5 @@
 [Home](home)
-- [How to use a RSD](howtouse)
+- [How to use a RSD](How-To-Use-a-DLM-RSD)
   - [example usages](exampleusage)
 - [How to Contribute](contribute)
 - [DLM-RSD Design and Fabrication](designandfabrication)
