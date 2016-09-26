@@ -1,6 +1,6 @@
 [Home](home)
-- [How to use a RSD](howto)
-  - [example usages](examples)
+- [How to use a RSD](howtouse)
+  - [example usages](exampleusage)
 - [How to Contribute](contribute)
 - [DLM-RSD Design and Fabrication](designandfabrication)
   - [Physical Model](physicalmodel)
@@ -8,3 +8,4 @@
   - [Microcontroller Code](microcontrollercode)
   - [Acquisition Software](acquisitionsoftware)
   - [Analysis Algorithms](analysisalgorithms)
+    - [FFT Analysis](rsdFFT)
