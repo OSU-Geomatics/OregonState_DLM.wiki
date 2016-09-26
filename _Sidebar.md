@@ -1,7 +1,7 @@
 [Home](home)
 - [How to use a RSD](How-To-Use-a-DLM-RSD)
   - [example usages](exampleusage)
-- [How to Contribute](contribute)
+- [How to Contribute](How-To-Contribute)
 - [DLM-RSD Design and Fabrication](designandfabrication)
   - [Physical Model](physicalmodel)
   - [Electronics Package](electronicspackage)
