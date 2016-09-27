@@ -38,6 +38,7 @@ Choose an executable and run it.  The software is programmed to automatically de
 - If serial_installer has not been run, the COM ports will not be detected and you can not acquire data from the sensors
 
 # How to Run DLMc
+![dlmc](https://cloud.githubusercontent.com/assets/7690281/18741180/8e54523c-8062-11e6-8c8b-5af9bab1cef4.png)
 DLMc.exe is the command line tool.  It can be run two ways:
 
 1) double clicking the exe, or calling it from the command line with no parameters.  This will start logging data to a file name based on the current computer time.
@@ -50,4 +51,6 @@ DLMc.exe test.txt
 Press Q, then press enter to stop logging.
 
 # How to Run DLMg
+![gui](https://cloud.githubusercontent.com/assets/7690281/18741025/c9e30d3a-8061-11e6-80fb-ad987fd1dba3.png)
+
 - (add description here)
