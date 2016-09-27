@@ -1,1 +1,1 @@
-design and fabrication of the RSDs
+See the final report, located in the doc folder for detailed info on the design and fabrication of the DLM.
