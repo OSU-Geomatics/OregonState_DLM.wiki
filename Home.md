@@ -7,8 +7,8 @@
 - For more information, check out the [wiki](https://github.com/OSU-Geomatics/OregonState_DLM/wiki)
 
 ## Overview
-<img src="https://github.com/OSU-Geomatics/OregonState_DLM/blob/master/doc/img/RSDlenghs.jpg" width="350">
-<img src="https://github.com/OSU-Geomatics/OregonState_DLM/blob/master/doc/img/RSDweights.jpg" width="350">
+<img src="https://github.com/OSU-Geomatics/OregonState_DLM/blob/master/doc/img/RSDlenghs.jpg" width="250">
+<img src="https://github.com/OSU-Geomatics/OregonState_DLM/blob/master/doc/img/RSDweights.jpg" width="250">
 
 Desktop Learning Modules (DLMs) are created in an attempt to assist with students synthesizing seemingly disparate course concepts when used in conjunction with inductive and interactive learning techniques.  At Oregon State, two DLM Response Spectrum Devices (RSDs) have been created with a focus on understanding how soil and transportation infrastructure interact during natural hazards.  
 
