@@ -5,7 +5,7 @@ The hope for this project is that others will build on and improve the DLMs to i
 Use the "issues" tab to add a bug that you have discovered in any part of the workflow.  Before creating a new issue, search to see if someone else has already brought it up in another issue.  By using the issues rather than email, it ensures that other users as well as the developers can track any known issues.
 
 ## Document ideas for improvements
-As you use the DLM, you will probably have ideas for how to improve the DLM.
+As you use the DLM, you will probably have ideas for how to improve the DLM.  Documenting these ideas in the "issues" tab will help to consolidate all of the ideas in one place, as well as spark useful discussions.
 
 ## Add Data Analysis Algorithms
 The data from the DLM is saved to a text file, with the format:
