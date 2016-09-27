@@ -53,4 +53,17 @@ Press Q, then press enter to stop logging.
 # How to Run DLMg
 ![gui](https://cloud.githubusercontent.com/assets/7690281/18741025/c9e30d3a-8061-11e6-80fb-ad987fd1dba3.png)
 
-- (add description here)
+- Use the Legend to turn plots on and off using the checkbox
+- Click the legend color buttons to select a color for that line
+- Change the "scrolling dt" to determine the amount of previous data to show on the scrolling window
+- Change the y limits under the settings tab
+- Change the line thickness (note: can slow plotting substantially)
+- The status window shows GUI status output
+- The Sample Rate and plot frames per second are shown below the plot
+- Use the start/restart button to start data collection
+- Leave the filename unchecked if you don't want to save data
+- Check the filename and navigate to a valid text file
+- Click Stop to stop acquisition of data and save data, if the filename is checked
+- Click "restart" to restart data collection
+- Use the "Save" button if the filename was not selected, or invalid when the "stop" button was hit
+- All of the data (even that not plotted) will be saved to the text file
