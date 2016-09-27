@@ -3,7 +3,7 @@
   - [example usages](Example-Usage)
 - [Troubleshooting](Troubleshooting)
 - [How to Contribute](How-To-Contribute)
-- [DLM-RSD Design and Fabrication](Design-And-Fabrication)
+- [Design and Fabrication](Design-And-Fabrication)
   - [Physical Model](Physical-Model)
   - [Electronics Package](Electronics-Package)
   - [Microcontroller Code](Microcontroller-Algorithms)
